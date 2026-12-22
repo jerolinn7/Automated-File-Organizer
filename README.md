@@ -52,6 +52,11 @@ Project Output
 
 Files are successfully organized into different folders based on their extensions.
 
+OUTPUT:
+
+<img width="916" height="1532" alt="IMG_20261223_023343" src="https://github.com/user-attachments/assets/f47d6b6c-492d-4642-8449-a0bfcc8b74bb" />
+<img width="916" height="388" alt="IMG_20261223_023804" src="https://github.com/user-attachments/assets/26de1ac3-165b-49c2-8785-fc72f1b01148" />
+
 
 Internship
 
